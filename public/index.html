@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RailReserve — Railway Reservation System</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">RR</span>
+        <div>
+          <h1>RailReserve</h1>
+          <p class="subtitle">Express &amp; Superfast Ticket Booking</p>
+        </div>
+      </div>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#search-section">Book Tickets</a>
+        <a href="#pnr-section">PNR Status</a>
+        <a href="#bookings-section">My Bookings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="search-section" class="card search-card" aria-labelledby="search-heading">
+      <div class="section-head">
+        <h2 id="search-heading">Search Trains</h2>
+        <span class="hint">Select route &amp; journey date to view live seat availability</span>
+      </div>
+
+      <form id="search-form" class="search-grid">
+        <div class="field">
+          <label for="from-select">From Station</label>
+          <select id="from-select" name="from">
+            <option value="">All Origins</option>
+          </select>
+        </div>
+
+        <button type="button" id="swap-stations" class="btn-icon" title="Swap origin and destination" aria-label="Swap origin and destination">
+          &#8646;
+        </button>
+
+        <div class="field">
+          <label for="to-select">To Station</label>
+          <select id="to-select" name="to">
+            <option value="">All Destinations</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="date-input">Journey Date</label>
+          <input type="date" id="date-input" name="date" required />
+        </div>
+
+        <div class="field field-action">
+          <button type="submit" class="btn btn-primary">Find Trains</button>
+        </div>
+      </form>
+    </section>
+
+    <section aria-labelledby="results-heading" class="results-section">
+      <div class="section-head">
+        <h2 id="results-heading">Available Trains</h2>
+        <span id="results-count" class="badge">Loading...</span>
+      </div>
+      <div id="trains-list" class="trains-list"></div>
+    </section>
+
+    <div class="two-col-grid">
+      <section id="pnr-section" class="card" aria-labelledby="pnr-heading">
+        <div class="section-head">
+          <h2 id="pnr-heading">PNR Status Lookup</h2>
+        </div>
+        <form id="pnr-form" class="inline-form">
+          <label for="pnr-input" class="sr-only">10-digit PNR number</label>
+          <input
+            type="text"
+            id="pnr-input"
+            inputmode="numeric"
+            pattern="\d{10}"
+            maxlength="10"
+            placeholder="Enter 10-digit PNR"
+            required
+          />
+          <button type="submit" class="btn btn-secondary">Check Status</button>
+        </form>
+        <div id="pnr-result" class="pnr-result" aria-live="polite"></div>
+      </section>
+
+      <section id="bookings-section" class="card" aria-labelledby="bookings-heading">
+        <div class="section-head">
+          <h2 id="bookings-heading">Recent Bookings</h2>
+          <button type="button" id="refresh-bookings" class="btn btn-ghost btn-sm">Refresh</button>
+        </div>
+        <div id="bookings-list" class="bookings-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="booking-dialog" class="modal" aria-labelledby="dialog-title">
+    <form id="booking-form" method="dialog" class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h3 id="dialog-title">Book Ticket</h3>
+          <p id="dialog-subtitle" class="subtitle"></p>
+        </div>
+        <button type="button" id="close-dialog" class="btn-icon" aria-label="Close booking dialog">&times;</button>
+      </div>
+
+      <div class="booking-summary" id="dialog-summary"></div>
+
+      <div class="field">
+        <label for="contact-email">Contact Email</label>
+        <input type="email" id="contact-email" required placeholder="passenger@example.com" />
+      </div>
+
+      <div class="passengers-header">
+        <h4>Passengers (Max 6)</h4>
+        <button type="button" id="add-passenger" class="btn btn-ghost btn-sm">+ Add Passenger</button>
+      </div>
+
+      <div id="passengers-container" class="passengers-container"></div>
+
+      <div class="modal-footer">
+        <div class="fare-total">
+          <span>Total Fare:</span>
+          <strong id="dialog-total-fare">&#8377;0</strong>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="cancel-dialog" class="btn btn-ghost">Cancel</button>
+          <button type="submit" class="btn btn-primary">Confirm Booking</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

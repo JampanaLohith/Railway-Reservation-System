@@ -1,0 +1,22 @@
+{
+  "name": "railway-reservation-system",
+  "version": "1.0.0",
+  "description": "Full-stack Railway Reservation System with train search, seat availability, multi-passenger booking, PNR tracking, and ticket cancellation.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [
+    "railway",
+    "reservation",
+    "booking",
+    "nodejs",
+    "pnr"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

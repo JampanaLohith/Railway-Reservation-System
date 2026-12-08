@@ -1,0 +1,161 @@
+[
+  {
+    "trainNumber": "12951",
+    "name": "Mumbai Rajdhani Express",
+    "type": "Rajdhani",
+    "from": { "code": "MMCT", "name": "Mumbai Central" },
+    "to": { "code": "NDLS", "name": "New Delhi" },
+    "departureTime": "17:00",
+    "arrivalTime": "08:32",
+    "duration": "15h 32m",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "classes": {
+      "1A": { "label": "First AC (1A)", "fare": 4755, "totalSeats": 18, "coachPrefix": "H" },
+      "2A": { "label": "AC 2 Tier (2A)", "fare": 2870, "totalSeats": 46, "coachPrefix": "A" },
+      "3A": { "label": "AC 3 Tier (3A)", "fare": 2045, "totalSeats": 64, "coachPrefix": "B" }
+    }
+  },
+  {
+    "trainNumber": "12301",
+    "name": "Howrah Rajdhani Express",
+    "type": "Rajdhani",
+    "from": { "code": "HWH", "name": "Howrah Jn" },
+    "to": { "code": "NDLS", "name": "New Delhi" },
+    "departureTime": "16:50",
+    "arrivalTime": "10:05",
+    "duration": "17h 15m",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "classes": {
+      "1A": { "label": "First AC (1A)", "fare": 4910, "totalSeats": 18, "coachPrefix": "H" },
+      "2A": { "label": "AC 2 Tier (2A)", "fare": 2990, "totalSeats": 46, "coachPrefix": "A" },
+      "3A": { "label": "AC 3 Tier (3A)", "fare": 2120, "totalSeats": 64, "coachPrefix": "B" }
+    }
+  },
+  {
+    "trainNumber": "12002",
+    "name": "Bhopal Shatabdi Express",
+    "type": "Shatabdi",
+    "from": { "code": "NDLS", "name": "New Delhi" },
+    "to": { "code": "RKMP", "name": "Rani Kamalapati" },
+    "departureTime": "06:00",
+    "arrivalTime": "14:25",
+    "duration": "8h 25m",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "classes": {
+      "EC": { "label": "Exec. Chair Car (EC)", "fare": 2580, "totalSeats": 56, "coachPrefix": "E" },
+      "CC": { "label": "AC Chair Car (CC)", "fare": 1365, "totalSeats": 78, "coachPrefix": "C" }
+    }
+  },
+  {
+    "trainNumber": "22436",
+    "name": "Vande Bharat Express",
+    "type": "Vande Bharat",
+    "from": { "code": "NDLS", "name": "New Delhi" },
+    "to": { "code": "BSB", "name": "Varanasi Jn" },
+    "departureTime": "06:00",
+    "arrivalTime": "14:00",
+    "duration": "8h 00m",
+    "days": ["Mon", "Tue", "Wed", "Fri", "Sat", "Sun"],
+    "classes": {
+      "EC": { "label": "Exec. Chair Car (EC)", "fare": 3315, "totalSeats": 52, "coachPrefix": "E" },
+      "CC": { "label": "AC Chair Car (CC)", "fare": 1750, "totalSeats": 78, "coachPrefix": "C" }
+    }
+  },
+  {
+    "trainNumber": "12627",
+    "name": "Karnataka Express",
+    "type": "Superfast",
+    "from": { "code": "SBC", "name": "KSR Bengaluru" },
+    "to": { "code": "NDLS", "name": "New Delhi" },
+    "departureTime": "19:20",
+    "arrivalTime": "09:00",
+    "duration": "37h 40m",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "classes": {
+      "1A": { "label": "First AC (1A)", "fare": 5620, "totalSeats": 18, "coachPrefix": "H" },
+      "2A": { "label": "AC 2 Tier (2A)", "fare": 3290, "totalSeats": 46, "coachPrefix": "A" },
+      "3A": { "label": "AC 3 Tier (3A)", "fare": 2260, "totalSeats": 64, "coachPrefix": "B" },
+      "SL": { "label": "Sleeper (SL)", "fare": 875, "totalSeats": 72, "coachPrefix": "S" }
+    }
+  },
+  {
+    "trainNumber": "12841",
+    "name": "Coromandel Express",
+    "type": "Superfast",
+    "from": { "code": "HWH", "name": "Howrah Jn" },
+    "to": { "code": "MAS", "name": "MGR Chennai Central" },
+    "departureTime": "15:20",
+    "arrivalTime": "16:55",
+    "duration": "25h 35m",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "classes": {
+      "2A": { "label": "AC 2 Tier (2A)", "fare": 2650, "totalSeats": 46, "coachPrefix": "A" },
+      "3A": { "label": "AC 3 Tier (3A)", "fare": 1840, "totalSeats": 64, "coachPrefix": "B" },
+      "SL": { "label": "Sleeper (SL)", "fare": 705, "totalSeats": 72, "coachPrefix": "S" }
+    }
+  },
+  {
+    "trainNumber": "12622",
+    "name": "Tamil Nadu Express",
+    "type": "Superfast",
+    "from": { "code": "NDLS", "name": "New Delhi" },
+    "to": { "code": "MAS", "name": "MGR Chennai Central" },
+    "departureTime": "21:05",
+    "arrivalTime": "06:15",
+    "duration": "33h 10m",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "classes": {
+      "1A": { "label": "First AC (1A)", "fare": 5240, "totalSeats": 18, "coachPrefix": "H" },
+      "2A": { "label": "AC 2 Tier (2A)", "fare": 3080, "totalSeats": 46, "coachPrefix": "A" },
+      "3A": { "label": "AC 3 Tier (3A)", "fare": 2110, "totalSeats": 64, "coachPrefix": "B" },
+      "SL": { "label": "Sleeper (SL)", "fare": 815, "totalSeats": 72, "coachPrefix": "S" }
+    }
+  },
+  {
+    "trainNumber": "12903",
+    "name": "Golden Temple Mail",
+    "type": "Superfast",
+    "from": { "code": "MMCT", "name": "Mumbai Central" },
+    "to": { "code": "ASR", "name": "Amritsar Jn" },
+    "departureTime": "18:45",
+    "arrivalTime": "23:45",
+    "duration": "29h 00m",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "classes": {
+      "1A": { "label": "First AC (1A)", "fare": 4890, "totalSeats": 18, "coachPrefix": "H" },
+      "2A": { "label": "AC 2 Tier (2A)", "fare": 2880, "totalSeats": 46, "coachPrefix": "A" },
+      "3A": { "label": "AC 3 Tier (3A)", "fare": 1990, "totalSeats": 64, "coachPrefix": "B" },
+      "SL": { "label": "Sleeper (SL)", "fare": 765, "totalSeats": 72, "coachPrefix": "S" }
+    }
+  },
+  {
+    "trainNumber": "12007",
+    "name": "Mysuru Shatabdi Express",
+    "type": "Shatabdi",
+    "from": { "code": "MAS", "name": "MGR Chennai Central" },
+    "to": { "code": "SBC", "name": "KSR Bengaluru" },
+    "departureTime": "06:00",
+    "arrivalTime": "10:45",
+    "duration": "4h 45m",
+    "days": ["Mon", "Tue", "Thu", "Fri", "Sat", "Sun"],
+    "classes": {
+      "EC": { "label": "Exec. Chair Car (EC)", "fare": 1760, "totalSeats": 56, "coachPrefix": "E" },
+      "CC": { "label": "AC Chair Car (CC)", "fare": 920, "totalSeats": 78, "coachPrefix": "C" }
+    }
+  },
+  {
+    "trainNumber": "20901",
+    "name": "Mumbai - Gandhinagar Vande Bharat",
+    "type": "Vande Bharat",
+    "from": { "code": "MMCT", "name": "Mumbai Central" },
+    "to": { "code": "GNC", "name": "Gandhinagar Capital" },
+    "departureTime": "06:00",
+    "arrivalTime": "12:25",
+    "duration": "6h 25m",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    "classes": {
+      "EC": { "label": "Exec. Chair Car (EC)", "fare": 2505, "totalSeats": 52, "coachPrefix": "E" },
+      "CC": { "label": "AC Chair Car (CC)", "fare": 1275, "totalSeats": 78, "coachPrefix": "C" }
+    }
+  }
+]
